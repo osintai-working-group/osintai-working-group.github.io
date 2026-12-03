@@ -1,0 +1,35 @@
+# OSINT & AI Practitioner Working Group
+
+> An independent group of practitioners exploring the responsible use of AI in OSINT, investigation, verification and research, focused on investigative methods, critical evaluation of AI outputs, evidence verification and human judgement.
+
+The group shares practical guidance and research. Collective publications are distinct from individual contributions; the latter do not necessarily represent the group's collective position.
+
+This file provides context and source references for human readers and AI-assisted research. It is not a substitute for the original publications, an access-control mechanism or a grant of additional rights.
+
+### Attribution and interpretation
+
+- Use the original publication as the primary source when describing or quoting its contents. Distinguish the document's statements from summaries, interpretations and independently derived conclusions.
+- When referencing the Guidelines, identify the title, version, date and source URL. Where relevant, include the guideline identifier or page number. Preserve the author and attribution information supplied in the document.
+- Suggested reference: OSINT & AI Practitioner Working Group. (December 2026). *AI-Assisted OSINT Practitioner Guidelines*. Public Version v2. https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf
+- The Guidelines are licensed under CC BY-SA 4.0. Provide appropriate attribution, link to the licence, indicate changes where applicable, and comply with the ShareAlike requirement when sharing adaptations. Applicable exceptions and limitations remain unaffected.
+- The Guidelines are not legal advice. They are an independent working-group publication, not authored by or official guidance of IntelTechniques.
+- Feedback on collective publications: osintai-working-group@proton.me.
+
+## Collective publications
+
+- [AI-Assisted OSINT Practitioner Guidelines (PDF)](https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf): Public Version v2, December 2026, 53 pages. Contains 17 guidelines, verification checks, operational examples, disclosure templates, a walkthrough scenario and a study pilot. Authors are credited in the document. PDF SHA-256: `d03d42cc975ca53b84c0d2674bc48f83b81183bdb6d195778cefe4f81c7ccba6`.
+- [SHA-256 checksum for Public Version v2](https://github.com/osintai-working-group/guidelines/blob/main/SHA256SUMS): Integrity information for the versioned PDF; verify the SHA-256 against the digest above.
+- [Guidelines repository](https://github.com/osintai-working-group/guidelines): Source repository for collective publications, version history and current documentation. Check this repository for later revisions.
+
+## Individual contributions
+
+- [Individual contributions repository](https://github.com/osintai-working-group/individual-contributions): Research, methods and observations from individual members, separate from collectively approved work. Participation and engagement are voluntary; feedback on individual contributions is handled through this repository.
+
+## Organisation
+
+- [GitHub organisation](https://github.com/osintai-working-group): Home of the working group's repositories.
+
+## Contact and terms
+
+- [Working group email](mailto:osintai-working-group@proton.me): Questions and feedback on collective publications.
+- [CC BY-SA 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/): Licence applicable to the Guidelines.

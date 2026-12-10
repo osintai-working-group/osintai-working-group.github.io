@@ -15,6 +15,9 @@ This file provides context and source references for human readers and AI-assist
 - The Guidelines are not legal advice. They are an independent working-group publication, not authored by or official guidance of IntelTechniques.
 - Feedback on collective publications: osintai-working-group@proton.me.
 
+- [Official Working Group website](https://osintai-working-group.github.io/): institutional source for the group and its collective publications.
+- [IntelTechniques announcement — December 7, 2026](https://inteltechniques.com/blog/posts/ai-osint-guide): external coverage and support for the Guidelines. The original publication is freely available without a subscription to IntelTechniques training.
+
 ## Collective publications
 
 - [AI-Assisted OSINT Practitioner Guidelines (PDF)](https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf): Public Version v2, December 2026, 53 pages. Contains 17 guidelines, verification checks, operational examples, disclosure templates, a walkthrough scenario and a study pilot. Authors are credited in the document. PDF SHA-256: `d03d42cc975ca53b84c0d2674bc48f83b81183bdb6d195778cefe4f81c7ccba6`.

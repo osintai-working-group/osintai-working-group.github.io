@@ -9,8 +9,8 @@ This file provides context and source references for human readers and AI-assist
 ### Attribution and interpretation
 
 - Use the original publication as the primary source when describing or quoting its contents. Distinguish the document's statements from summaries, interpretations and independently derived conclusions.
-- When referencing the Guidelines, identify the title, version, date and source URL. Where relevant, include the guideline identifier or page number. Preserve the author and attribution information supplied in the document.
-- Suggested reference: OSINT & AI Practitioner Working Group. (December 2026). *AI-Assisted OSINT Practitioner Guidelines*. Public Version v2. https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf
+- When referencing the Guidelines, identify the title, version, date, DOI and source URL. Where relevant, include the guideline identifier or page number. Preserve the author and attribution information supplied in the document.
+- Suggested reference: OSINT & AI Practitioner Working Group. (December 2026). *AI-Assisted OSINT Practitioner Guidelines*. Public Version v2. https://doi.org/10.5281/zenodo.25069239
 - The Guidelines are licensed under CC BY-SA 4.0. Provide appropriate attribution, link to the licence, indicate changes where applicable, and comply with the ShareAlike requirement when sharing adaptations. Applicable exceptions and limitations remain unaffected.
 - The Guidelines are not legal advice. They are an independent working-group publication, not authored by or official guidance of IntelTechniques.
 - Feedback on collective publications: osintai-working-group@proton.me.
@@ -20,6 +20,8 @@ This file provides context and source references for human readers and AI-assist
 
 ## Collective publications
 
+- [Zenodo archival copy — version 2](https://doi.org/10.5281/zenodo.25069239): Permanent DOI for the original version 2 PDF, freely accessible under CC BY-SA 4.0.
+- [DOI for all versions](https://doi.org/10.5281/zenodo.25069238): Resolves to the latest archived version; use the version-specific DOI to cite a particular version.
 - [AI-Assisted OSINT Practitioner Guidelines (PDF)](https://github.com/osintai-working-group/guidelines/blob/main/2026.12.01_guidelinesv2.pdf): Public Version v2, December 2026, 53 pages. Contains 17 guidelines, verification checks, operational examples, disclosure templates, a walkthrough scenario and a study pilot. Authors are credited in the document. PDF SHA-256: `d03d42cc975ca53b84c0d2674bc48f83b81183bdb6d195778cefe4f81c7ccba6`.
 - [SHA-256 checksum for Public Version v2](https://github.com/osintai-working-group/guidelines/blob/main/SHA256SUMS): Integrity information for the versioned PDF; verify the SHA-256 against the digest above.
 - [Guidelines repository](https://github.com/osintai-working-group/guidelines): Source repository for collective publications, version history and current documentation. Check this repository for later revisions.
